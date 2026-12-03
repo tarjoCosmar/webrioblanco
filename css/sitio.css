@@ -1057,3 +1057,88 @@ summary:hover {
 .footer-info a:hover {
     color: #b07d00;
 }
+
+/* =====================================================================
+   NOTICIAS: botón "Ver noticias anteriores"
+   ===================================================================== */
+.ver-mas {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.ver-mas-contador {
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.ver-mas-boton {
+    cursor: pointer;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+/* Que el menú fijo no tape el título al saltar a una noticia */
+.noticia-item {
+    scroll-margin-top: 90px;
+}
+
+.noticia-item[hidden],
+.ver-mas[hidden],
+.ver-mas-boton[hidden] {
+    display: none;
+}
+
+/* ===== Transparencia: recuadro "Documentos publicados" ===== */
+.docs-publicados {
+    margin-top: 30px;
+    padding: 20px 22px;
+    background: var(--color-principal-suave);
+    border-left: 5px solid var(--color-acento);
+    border-radius: 8px;
+}
+
+.docs-publicados h2 {
+    margin: 0 0 12px;
+    font-size: 1.25rem;
+    color: var(--color-principal);
+}
+
+.docs-publicados ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.docs-publicados li {
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(29, 47, 102, 0.12);
+}
+
+.docs-publicados li:last-child {
+    border-bottom: none;
+}
+
+.docs-publicados a {
+    color: var(--color-principal);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.docs-publicados a:hover,
+.docs-publicados a:focus {
+    color: #0d1a40;
+}
+
+.doc-info {
+    display: block;
+    margin-top: 3px;
+    font-size: 0.85rem;
+    color: #555;
+}
+
+.docs-nota {
+    margin: 12px 0 0;
+    font-size: 0.85rem;
+    color: #555;
+}
