@@ -1,0 +1,32 @@
+name: Publicar sitio por FTP
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch: # permite publicar a mano desde la pestaña "Actions" de GitHub
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar código
+        uses: actions/checkout@v4
+
+      - name: Subir al servidor por FTP
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ftp.gadprioblanco.gob.ec
+          username: ftpuser@gadprioblanco.gob.ec # CONFIRMAR: mismo formato que la cuenta de Sinaí
+          password: ${{ secrets.FTP_PASSWORD }} # Configurar en GitHub > Settings > Secrets and variables > Actions
+          protocol: ftps
+          local-dir: ./
+          # Igual que en Sinaí: la cuenta FTP entra directamente a la carpeta del dominio
+          server-dir: ./
+          # Solo sube los archivos que cambiaron desde la última publicación
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            .vscode/**
+            .htaccess

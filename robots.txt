@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gadprioblanco.gob.ec/sitemap.xml

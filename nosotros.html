@@ -2,91 +2,147 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <title>Nosotros_GAD_Parroquial_Rio_Blanco</title>
-  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
-  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nosotros | GAD Parroquial Río Blanco</title>
+  <meta name="description" content="Autoridades del GAD Parroquial Rural de Río Blanco, periodo 2023-2027: presidente y vocales con sus comisiones.">
+  <link rel="canonical" href="https://gadprioblanco.gob.ec/nosotros.html">
+  <meta name="theme-color" content="#1d2f66">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="GAD Parroquial Río Blanco">
+  <meta property="og:locale" content="es_EC">
+  <meta property="og:title" content="Nosotros | GAD Parroquial Río Blanco">
+  <meta property="og:description" content="Autoridades del GAD Parroquial Rural de Río Blanco, periodo 2023-2027: presidente y vocales con sus comisiones.">
+  <meta property="og:url" content="https://gadprioblanco.gob.ec/nosotros.html">
+  <meta property="og:image" content="https://gadprioblanco.gob.ec/img/og-rioblanco.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="css/sitio.css?v=20261203">
+  <link rel="icon" href="logo.png" type="image/png">
 </head>
 <body>
-  <header class="cover">
-    <div class="cover-image"></div>
-    <div class="cover-content">
-      <h1>GAD Parroquial de Rio Blanco</h1>
-      <p>El Gobierno Autónomo Descentralizado Parroquial Rural de Río Blanco y su máxima autoridad, tienen el honor de extender una cordial invitación al acto de deliberación pública en el marco del proceso de Rendición de Cuentas 2023 de la institución.                                   Se comunica que se realizaran las debidas  invitaciones presenciales.</p>
-      <a href="http://gapsi.gob.ec/pdf/Rendici%C3%B3n_de_cuentas_2022.pdf" class="btn btn-primary">Rendición de cuentas 2022</a>
-    </div>
-  </header>
+    <!-- Header con imagen de portada -->
+    <header class="header">
+        <div class="container">
+            <img src="logo.png" alt="GAD Parroquial de Río Blanco" class="logo logo-header">
+        </div>
+    </header>
 
-  <div class="container">
+    <!-- Menú de navegación sticky (debajo del header) -->
     <nav class="navbar">
-      <ul class="menu">
-        <li><a href="index.html">Inicio</a></li>
-        <li>
-          <a href="nosotros.html">Sobre Nosotros</a>
-        </li>
-        <li>
-          <a href="transparencia.html">Transparencia</a>
-         
-        </li>
-        <li><a href="noticias.html">Noticias</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
-      </ul>
+        <div class="container">
+            <!-- Botón hamburguesa (solo visible en móviles) -->
+            <button class="hamburger" aria-label="Menú" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <!-- Menú principal -->
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="noticias.html">Noticias</a></li>
+                <li><a href="transparencia.html">Transparencia</a></li>
+                <li><a href="nosotros.html" aria-current="page">Nosotros</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </div>
     </nav>
-  </div>
 
-  <section class="team">
-    <div class="container">
-      <h2>Autoridades</h2>
-      <div class="team-members">
-        <div class="member">
-          <img src="images/autoridad1.jpg" alt="Autoridad 1">
-          <h3>Nombre Autoridad 1</h3>
-          <p>Cargo Autoridad 1</p>
-        </div>
-        <div class="member">
-          <img src="images/autoridad2.jpg" alt="Autoridad 2">
-          <h3>Nombre Autoridad 2</h3>
-          <p>Cargo Autoridad 2</p>
-        </div>
-        <div class="member">
-          <img src="images/autoridad3.jpg" alt="Autoridad 3">
-          <h3>Nombre Autoridad 3</h3>
-          <p>Cargo Autoridad 3</p>
-        </div>
-      </div>
-      <h2>Trabajadores</h2>
-      <div class="team-members">
-        <div class="member">
-          <img src="images/trabajador1.jpg" alt="Trabajador 1">
-          <h3>Nombre Trabajador 1</h3>
-          <p>Cargo Trabajador 1</p>
-        </div>
-        <div class="member">
-          <img src="images/trabajador2.jpg" alt="Trabajador 2">
-          <h3>Nombre Trabajador 2</h3>
-          <p>Cargo Trabajador 2</p>
-        </div>
-        <div class="member">
-          <img src="images/trabajador3.jpg" alt="Trabajador 3">
-          <h3>Nombre Trabajador 3</h3>
-          <p>Cargo Trabajador 3</p>
-        </div>
-      </div>
-    </div>
-  </section>
+    <!-- Autoridades del GAD (periodo 2023-2027) -->
+    <section class="team">
+        <div class="container">
+            <h1 class="sr-only">Autoridades del GAD Parroquial Río Blanco</h1>
+            <h2>Autoridades 2023-2027</h2>
 
+            <div class="team-foto">
+                <img src="img/nosotros.jpg" width="1080" height="1395" alt="Autoridades del GAD Parroquial Río Blanco frente al edificio del GAD: Vicente Coronel, Irma Jara, el presidente Rodrigo Lalangui, Lourdes Huachapa y Klever Coronel">
+            </div>
 
-  <footer>
-    <div class="container">
-      <p>&copy; 2024 MK System</p>
-      <p>Desarrollado por <a href="https://www.mk-system.com">MK System</a></p>
-      <p>Juan de la Cruz y Soasti, Macas, Ecuador</p>
-      <p>cel: 0985323502 / email: tarjo_cm@hotmail.com</p>
-    </div>
-  </footer>
-  
-  
+            <!-- Para poner fotos individuales (como en Sinaí), cambiar el
+                 <div class="member-iniciales"> por <img src="..." alt="..."> -->
+            <div class="team-members">
+                <div class="member autoridad-principal">
+                    <div class="member-iniciales" aria-hidden="true">RL</div>
+                    <h3>Rodrigo Lalangui</h3>
+                    <p class="member-cargo">Presidente</p>
+                    <ul class="member-comisiones">
+                        <li>Vialidad y obras públicas</li>
+                    </ul>
+                </div>
+                <div class="member">
+                    <div class="member-iniciales" aria-hidden="true">VC</div>
+                    <h3>Vicente Coronel</h3>
+                    <p class="member-cargo">Vocal</p>
+                    <ul class="member-comisiones">
+                        <li>Social y deportiva</li>
+                    </ul>
+                </div>
+                <div class="member">
+                    <div class="member-iniciales" aria-hidden="true">IJ</div>
+                    <h3>Irma Jara</h3>
+                    <p class="member-cargo">Vocal</p>
+                    <ul class="member-comisiones">
+                        <li>Igualdad y género</li>
+                        <li>Social y deportiva</li>
+                        <li>Económico productivo</li>
+                    </ul>
+                </div>
+                <div class="member">
+                    <div class="member-iniciales" aria-hidden="true">LH</div>
+                    <h3>Lourdes Huachapa</h3>
+                    <p class="member-cargo">Vocal</p>
+                    <ul class="member-comisiones">
+                        <li>Igualdad y género</li>
+                        <li>Económico y productivo</li>
+                        <li>Medio ambiente y recursos hídricos</li>
+                    </ul>
+                </div>
+                <div class="member">
+                    <div class="member-iniciales" aria-hidden="true">KC</div>
+                    <h3>Klever Coronel</h3>
+                    <p class="member-cargo">Vocal</p>
+                    <ul class="member-comisiones">
+                        <li>Medio ambiente y recursos hídricos</li>
+                        <li>Asentamientos humanos</li>
+                        <li>Movilidad y conectividad</li>
+                    </ul>
+                </div>
+            </div>
 
- <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
-  <script src="js/nav.js"></script>
+            <!-- PENDIENTE: sección "Trabajadores", igual que en Sinaí, cuando se tengan
+                 los nombres, cargos y fotos del personal. -->
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <img src="logo.png" alt="GAD Parroquial de Río Blanco" class="footer-logo">
+                <div class="footer-info">
+                    <p>Edificio del GAD Parroquial, parroquia Río Blanco, cantón Morona, Morona Santiago</p>
+                    <!-- PENDIENTE: agregar teléfono y correo oficiales del GAD, igual que en Sinaí:
+                    <p>Teléfono: +593 ... | Email: ...@...</p> -->
+                </div>
+
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/profile.php?id=100092594731428" target="_blank" rel="noopener" aria-label="Facebook">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <!-- Separador -->
+            <div class="noticia-separador"></div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 GAD Parroquial Río Blanco. Contenido institucional protegido.</p>
+                <p>Plataforma desarrollada por MK System</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/menu.js?v=20261203"></script>
 </body>
 </html>
