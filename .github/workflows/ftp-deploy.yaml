@@ -17,7 +17,7 @@ jobs:
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
           server: ftp.gadprioblanco.gob.ec
-          username: ftpuser@gadprioblanco.gob.ec # CONFIRMAR: mismo formato que la cuenta de Sinaí
+          username: gadprioblanco@gadprioblanco.gob.ec
           password: ${{ secrets.FTP_PASSWORD }} # Configurar en GitHub > Settings > Secrets and variables > Actions
           protocol: ftps
           local-dir: ./
