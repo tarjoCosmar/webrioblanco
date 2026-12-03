@@ -1048,3 +1048,12 @@ summary:hover {
 .contact-details a:hover {
     color: #b07d00;
 }
+
+.footer-info a {
+    color: var(--color-principal);
+    font-weight: 600;
+}
+
+.footer-info a:hover {
+    color: #b07d00;
+}
